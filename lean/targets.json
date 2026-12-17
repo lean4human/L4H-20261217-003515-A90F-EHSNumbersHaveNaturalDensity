@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-003515-A90F-EHSNumbersHaveNaturalDensity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "bd2b5af5ea278820d23291a21d78670b2d838289ab229acb3160e9933037c560",
+      "source": {
+        "revision": "ff6174658f066b31112dbcb50f1cd36a5c75aa26",
+        "path": "README.md",
+        "sha256": "f9346845ccf9368422692347b21a8fd095e7a70cc820049e59a05ebe91eeaa36",
+        "authors": [
+          "Paul Erdős",
+          "G. E. Hardy",
+          "M. V. Subbarao"
+        ],
+        "locator": "Page 557, Section 3, Problem B, opening question on the existence of the natural density of EHS numbers.",
+        "prior_credit": "Hardy and Subbarao record the question from discussions with Paul Erdős. They prove that the set of EHS numbers is infinite in Theorem 2.12."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $S$ be the set of positive integers $m$ for which there is a prime $p$ with $p\\mid(m!+1)$ and $p\\not\\equiv 1\\pmod m$.\n\nDoes the following hold for some real number $c\\in\\mathbb R$?\n\n$$\n\\lim_{x\\to\\infty}\\frac{\\lvert S\\cap[1,x]\\rvert}{x}=c.\n$$",
+          "title": "Existence of the natural density of EHS numbers (Erdős Problem 1074)",
+          "value": "A proof or disproof settles whether the fraction of positive integers that are EHS numbers converges."
+        },
+        "zh": {
+          "statement": "设 $S$ 为满足下述条件的正整数 $m$ 的集合。存在素数 $p$，使得 $p\\mid(m!+1)$ 且 $p\\not\\equiv 1\\pmod m$。\n\n是否存在实数 $c\\in\\mathbb R$，使得下列极限等于 $c$？\n\n$$\n\\lim_{x\\to\\infty}\\frac{\\lvert S\\cap[1,x]\\rvert}{x}=c.\n$$",
+          "title": "EHS 数的自然密度是否存在（埃尔德什第 1074 题）",
+          "value": "证明或否证此命题可确定 EHS 数在正整数中所占比例是否收敛。"
+        }
+      }
+    }
+  }
 }
